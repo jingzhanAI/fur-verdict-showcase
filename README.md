@@ -18,15 +18,29 @@ Tap *"Try an example: pineapple pizza"* on the home page for a guided tour in fi
 
 Fur Verdict is a mobile-first web app that I designed, built, tested and deployed end to end as a solo project: a lightweight single-page front end, a serverless Cloudflare backend, the Anthropic API as the judge, and an automated test suite. It is entertainment only; see its [Privacy](https://fur-verdict.jennymy005.workers.dev/privacy) and [Terms](https://fur-verdict.jennymy005.workers.dev/terms) pages.
 
-## The idea behind Fur Verdict
+## Our story: every family has a little judge
 
-**Less arguing. More laughing.**
+**Real Disputes. Cartoon Judge. Less Arguing. More Laughing.**
 
-In many families, children naturally become little judges when their parents disagree. They listen to both sides, offer surprisingly creative opinions, and sometimes turn an argument into laughter. Fur Verdict is inspired by that: instead of carrying on a small argument, people invite a playful AI judge to hear both sides and deliver a light-hearted verdict.
+Every family has arguments. What if we could turn them into laughter?
+
+Who should wash the dishes? Who gets the remote? Who is responsible for walking the dog? And why does Mom always have the final word?
+
+Sometimes, the most unexpected judges in a family are the children and pets. Their innocent perspectives, surprising logic, and hilarious observations can turn an argument into a moment of laughter.
+
+**That's the inspiration behind Fur Verdict.**
+
+We created an AI-powered virtual courtroom where everyday disagreements are heard by fictional animal and kid judges. Each judge brings a unique personality, a different perspective, and a touch of humor to the courtroom.
+
+Our mission isn't to decide who wins or loses. It's to help people see things differently, break the tension, and reconnect through humor.
+
+Fur Verdict is designed for entertainment, not legal advice or binding decisions.
+
+> *Because sometimes, laughter is the best verdict.*
 
 The inspiration is a child's playful point of view, without putting a real child in the position of settling a grown-ups' conflict. That is why the judges are cartoon characters, and why you can also use your own picture.
 
-The story is also on the site: [Every Family Has a Little Judge](https://fur-verdict.jennymy005.workers.dev/about).
+The same story is on the site: [Every Family Has a Little Judge](https://fur-verdict.jennymy005.workers.dev/about).
 
 ### Built for small, low-stakes disagreements
 
