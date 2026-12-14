@@ -1,0 +1,228 @@
+<div align="center">
+
+<img src="docs/banner.jpg" alt="Fur Verdict: AI-Powered Virtual Courtroom" width="100%">
+
+# Fur Verdict — AI-Powered Virtual Courtroom
+
+### Two people argue. A cartoon judge rules. Friends vote as the jury.
+
+**[▶ Try it live: fur-verdict.jennymy005.workers.dev](https://fur-verdict.jennymy005.workers.dev/)**
+
+Tap *"Try an example: pineapple pizza"* on the home page for a guided tour in five steps (pick a judge, argue in a room, get the verdict, friends vote, share a picture). No sign-up needed.
+
+<img src="docs/screenshots/hero.jpg" alt="Fur Verdict in five steps: pick a judge, argue in a room, get the verdict, friends vote, share a picture" width="100%">
+
+</div>
+
+> **This is a showcase repository.** It holds the product story, pictures and architecture notes only. The source code of Fur Verdict is private. I am happy to walk through it in an interview or share access on request (see Contact below).
+
+Fur Verdict is a mobile-first web app that I designed, built, tested and deployed end to end as a solo project: a lightweight single-page front end, a serverless Cloudflare backend, the Anthropic API as the judge, and an automated test suite. It is entertainment only; see its [Privacy](https://fur-verdict.jennymy005.workers.dev/privacy) and [Terms](https://fur-verdict.jennymy005.workers.dev/terms) pages.
+
+## The idea behind Fur Verdict
+
+**Less arguing. More laughing.**
+
+In many families, children naturally become little judges when their parents disagree. They listen to both sides, offer surprisingly creative opinions, and sometimes turn an argument into laughter. Fur Verdict is inspired by that: instead of carrying on a small argument, people invite a playful AI judge to hear both sides and deliver a light-hearted verdict.
+
+The inspiration is a child's playful point of view, without putting a real child in the position of settling a grown-ups' conflict. That is why the judges are cartoon characters, and why you can also use your own picture.
+
+The story is also on the site: [Every Family Has a Little Judge](https://fur-verdict.jennymy005.workers.dev/about).
+
+### Built for small, low-stakes disagreements
+
+| Everyday dispute | Who argues about it |
+|---|---|
+| Who should wash the dishes tonight? | Couples, housemates |
+| Who gets the last slice of pizza? | Families |
+| Who should walk the dog? | Parents and children |
+| Who started the argument? | Siblings |
+| Who should choose the next vacation destination? | Couples and families |
+| Who owes whom an apology? | Friends |
+| Who cheated during the board game? | Game nights, social groups |
+
+### Meet the judges
+
+Fur Verdict has eight cartoon judges, each with its own personality, and anyone can add their own. Two of them carry the story.
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/owl.jpg" alt="The Owl judge, the Fur Verdict mascot"></td>
+    <td width="50%"><img src="docs/kid.jpg" alt="The Kid judge, a cartoon child with a gavel"></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>🦉 The Owl: the brand mascot.</b> Wise, calm and analytical. It is the face of Fur Verdict (the home page, the logo and the default judge) and it weighs every point methodically, separating facts from feelings.</td>
+    <td valign="top"><b>🧒 The Kid: the little judge.</b> Playful, direct and imaginative. This is where the idea started: children as the unexpected little judges at home. It speaks in simple words and fresh, funny comparisons. It is a fully illustrated cartoon character, never a real child.</td>
+  </tr>
+</table>
+
+#### The whole bench
+
+<img src="docs/judges.jpg" alt="The eight judges: Owl, Cat, Dog, Panda, Parrot, Horse, Monkey and Kid" width="100%">
+
+The same case can get very different verdicts, which is a reason to hear it again with another judge.
+
+| Judge | Personality | Verdict style |
+|---|---|---|
+| 🦉 Owl | Wise, calm, analytical | Weighs each point methodically and separates facts from feelings |
+| 🧒 Kid | Playful, direct, imaginative | Simple words and fresh, funny comparisons |
+| 🐼 Panda | Gentle, loving, a peacemaker | Looks for common ground and a way to meet in the middle |
+| 🐱 Cat | Clever, sharp, a little sassy | Dry wit, spots the telling detail, gets to the point |
+| 🐶 Dog | Loyal, enthusiastic, sympathetic | Assumes good intentions and cheers for both sides |
+| 🦜 Parrot | Funny, chatty, dramatic | Theatrical flourishes and playful exaggeration |
+| 🐴 Horse | Strict, rational, loves the rules | Names the fairness rule behind the ruling |
+| 🐵 Monkey | Cheeky, funny, full of surprises | Playful twists and silly-but-apt comparisons |
+
+The character only changes the voice. Who is right comes from the facts in the two statements, never from the judge's personality, and the jokes never target a person's character, looks or background.
+
+#### Bring your own pet
+
+In the story, a child or a pet is sometimes the unexpected little judge. So any picture can take the bench: tap **Your own**, pick a picture of your dog, your cat or a character you made, and it presides over your case, appears on the share picture and speaks in a friendly all-round voice.
+
+<img src="docs/screenshots/pet.jpg" alt="A golden retriever as the judge: upload a picture, the pet presides, share the verdict" width="100%">
+
+- The picture is shrunk on the phone and stays on the device. It is sent to the server only when a case is shared with friends or opened as a room, and it is then kept with the case for at most 7 days, like everything else.
+- A custom picture gets the friendly all-round voice; the personalities belong to the eight built-in judges.
+- Pictures are not moderated automatically, so there is a report button, a delete button and an admin review page.
+- Whether a pet judge makes people share more is **not validated yet**.
+
+### What it is, and what it is not
+
+- **It is** a consumer social-entertainment app. The product loop is: a small dispute, a funny verdict, friends vote, and a picture to share.
+- **It is not** advice, mediation or a substitute for a real court. Anything involving violence, threats, abuse or self-harm is not judged: the judge gently says this court is not the right place and points to real help instead.
+- **Who uses it:** adults and teens, alone or together as a family. It is not meant for children under 13.
+
+### Status
+
+Fur Verdict is a working prototype. Whether people will come back to it, and whether any of it could earn money, is **not yet validated**. What I want to learn first, and the app already counts privately, with no names or contents:
+
+- how many visitors get a verdict,
+- how many rooms get a second side (Side B joins),
+- how many friends vote on a verdict,
+- how many verdicts are shared as a picture,
+- how many people open the app again on later days.
+
+The sharing loop (jury link and verdict picture) is the part of the design that I think matters most, and I also want to find out whether a pet judge makes people share more.
+
+## Try the guided example
+
+The home page has a pineapple-pizza example case that walks through the whole product in five steps. It is pre-written, so it needs no sign-up and makes no AI call.
+
+<img src="docs/screenshots/tour.jpg" alt="The guided example in five steps: pick a judge, argue in a room, get the verdict, friends vote, share a picture" width="100%">
+
+1. **Pick a judge.** Eight characters, each with a personality, plus three speaking styles.
+2. **Argue in a room.** Both sides have their say and can read each other.
+3. **Get the verdict.** A ruling with each person's share of responsibility, reasoning and advice.
+4. **Friends vote.** The jury sees the verdict (never the statements) and votes. You can cast a vote in the example; nothing is saved.
+5. **Share a picture.** The verdict becomes a card you can send to a group chat.
+
+## See it in action
+
+<table>
+  <tr>
+    <td width="25%"><img src="docs/screenshots/room.jpg" alt="Dispute room with both statements"></td>
+    <td width="25%"><img src="docs/screenshots/verdict-card.jpg" alt="The verdict with percentage split, reasoning and advice"></td>
+    <td width="25%"><img src="docs/screenshots/jury.jpg" alt="Friend jury page: vote form and live tally with comments"></td>
+    <td width="25%"><img src="docs/screenshots/share-card.jpg" alt="The shareable verdict picture"></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>1. Dispute room.</b> Side A writes and sends a link. Side B joins from their own phone. Either side can add a statement or ask for the verdict, any time.</td>
+    <td valign="top"><b>2. The verdict.</b> A one-line ruling, each side's share of responsibility, reasoning, a case summary and advice.</td>
+    <td valign="top"><b>3. Friends vote.</b> Anyone with the jury link reads the verdict (never the statements), picks who is more in the wrong, and leaves a line. The tally updates live.</td>
+    <td valign="top"><b>4. Share a picture.</b> One tap makes a card with the judge, both sides, the ruling, the split and what each side said.</td>
+  </tr>
+</table>
+
+## What it does
+
+1. **Choose a judge** (owl, cat, dog, panda, parrot, horse, monkey, kid, or your own picture) and a tone (serious, sassy, gentle).
+2. **Two ways to argue**
+   - *Same phone:* Side A writes, passes the phone, Side B writes.
+   - *Link room:* Side A writes and sends a link. Side B opens it on their own phone, reads the statement and answers. After that either person can add a statement or ask for the verdict at any time, round after round.
+3. **The judge rules.** The backend asks Claude for a structured verdict: a one-line ruling, each side's share of responsibility, reasoning, a case summary, and advice for each person.
+4. **Friends vote** on a jury link (they see the verdict, never the statements). New rounds reset the vote.
+5. **Share** the result as a generated picture (judge, both sides, verdict, percentage bar and the statements).
+
+Also: voice input, photo avatars for both sides, a 60-second "take back my statement" window, report and delete buttons, and a guided five-step example that costs nothing to try.
+
+## Engineering highlights
+
+| Area | What I built |
+|---|---|
+| **Backend** | One small serverless Cloudflare Worker with no framework: it serves the page, the JSON API, the Anthropic calls and private admin pages. |
+| **Storage** | Cloudflare Workers KV only, with expiring records. A case lives 7 days after its latest verdict, is hidden for 3 more, then deleted. |
+| **Cost and abuse control** | Per-address and global daily caps on AI calls, rate limits on every write, and a call that fails, times out or hits the safety path is not counted against the user. Real token usage is tracked to estimate cost per verdict. |
+| **AI integration** | A strict structured-output contract, server-side validation and clamping of every field, user statements passed as data and not as instructions, and a separate safety path for violence, abuse or self-harm that returns a gentle redirect instead of a verdict. Judge personalities change the voice only, never who is right. |
+| **Privacy by design** | No accounts and no emails. A random device id stays in the browser. Statements typed on one phone are sent to the AI and never stored. Short retention, a self-serve "Delete this case now", a report flow and a private admin review page. Privacy and Terms pages are built in. |
+| **Frontend** | Plain JavaScript and CSS with no framework: a small view router, a string dictionary ready for translation, canvas-generated share pictures, client-side image shrinking, and live polling that keeps focus and cursor. Everything builds into a single self-contained HTML file. |
+| **Product analytics, privately** | A private stats page shows the last 14 days of anonymous counts and AI cost, with no names or contents. |
+| **Tests** | **240 automated checks**: server tests that call the finished backend directly, and browser tests that drive the real page against it. The AI service and storage are mocked. |
+
+## Architecture
+
+```mermaid
+flowchart LR
+  A["Side A (phone)"] -->|statement| W
+  B["Side B (phone)"] -->|opens link, answers| W
+  F["Friends"] -->|jury link: vote| W
+  W["Cloudflare Worker<br/>page + JSON API"] -->|both statements| AI["Anthropic API"]
+  AI -->|structured verdict| W
+  W <--> KV[("Workers KV<br/>cases, votes,<br/>usage counters")]
+  O["Owner"] -->|private stats page| W
+```
+
+### Case lifecycle
+
+```mermaid
+stateDiagram-v2
+  [*] --> Open: room created or verdict made
+  Open --> Open: new statement / new verdict (a fresh 7 days)
+  Open --> Locked: 7 days after the latest verdict
+  Locked --> Deleted: 3 days pass, or a party deletes it
+  Open --> Deleted: a party or the owner deletes it
+```
+
+While a case is locked, nobody can read its verdict, statements or votes; the page only says that the case has expired.
+
+### How an AI call is limited
+
+```mermaid
+sequenceDiagram
+  participant P as Person asking for a verdict
+  participant W as Worker
+  participant K as KV
+  participant A as Anthropic
+  P->>W: request verdict
+  W->>K: daily caps
+  W->>K: count one round for this device
+  W->>A: statements as data, strict JSON contract
+  alt model fails, times out, bad JSON, or safety redirect
+    W->>K: give the round back
+    W-->>P: error / gentle redirect (not counted)
+  else valid verdict
+    W->>K: save case, new 7 days
+    W-->>P: verdict
+  end
+```
+
+## Design decisions and trade-offs
+
+- **No accounts.** A random device id in the browser identifies a person. That keeps the product friction-free and the data minimal, at the cost that clearing browser data resets the usage counter. A case link is the only credential for a case.
+- **A key-value store, not a database.** Workers KV is cheap and global but eventually consistent, with no transactions. Counters and rate limits are therefore guard rails, not accounting. I accepted that and designed it so the worst case is a few extra free calls, never lost data.
+- **Lesson learned: never list keys on a hot path.** An early version counted votes by listing keys on every refresh. On the free plan that ran out within hours. Votes now live in one record per case and round, so reading them is a single lookup.
+- **Short retention.** A case expires 7 days after its latest verdict, which limits what can leak or be abused. People in a case can delete it earlier.
+- **Prompt safety.** Statements are wrapped as quoted data, the model is told to ignore instructions inside them, output is parsed and clamped, and sensitive content takes a separate safety path with no verdict.
+
+## Known limitations
+
+- Uploaded pictures are not moderated automatically. There is a report button, a delete button and an admin review page, but a human has to look.
+- Voice input uses the browser's speech recognition, so it depends on the browser.
+- The interface is English only for now.
+- Not load tested. The daily caps are meant to bound cost, not to serve traffic spikes.
+
+## Contact
+
+Built by **Jing Zhan**. Questions, feedback, or want to see the code? Email [fur_verdict@yahoo.com](mailto:fur_verdict@yahoo.com).
+
+## Rights
+
+Copyright © 2026 Jing Zhan. **All rights reserved.** See [LICENSE](LICENSE). The text, screenshots and character artwork in this repository may be viewed for evaluation but not copied, reused or redistributed without written permission.
