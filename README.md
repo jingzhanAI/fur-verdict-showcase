@@ -92,7 +92,7 @@ The character only changes the voice. Who is right comes from the facts in the t
 
 In the story, a child or a pet is sometimes the unexpected little judge. So any picture can take the bench: tap **Your own**, pick a picture of your dog, your cat or a character you made, and it presides over your case, appears on the share picture and speaks in a friendly all-round voice.
 
-<img src="docs/screenshots/pet.jpg" alt="A golden retriever as the judge: upload a picture, the pet presides, share the verdict" width="100%">
+<img src="docs/screenshots/pet.jpg" alt="A pet dog as the judge: upload a picture, the pet presides, share the verdict" width="100%">
 
 - The picture is shrunk on the phone and stays on the device. It is sent to the server only when a case is shared with friends or opened as a room, and it is then kept with the case for at most 7 days, like everything else.
 - A custom picture gets the friendly all-round voice; the personalities belong to the eight built-in judges.
