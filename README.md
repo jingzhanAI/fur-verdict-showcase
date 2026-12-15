@@ -4,7 +4,7 @@
 
 # Fur Verdict — AI-Powered Virtual Courtroom
 
-### Two people argue. An unexpected judge rules. Friends vote as the jury.
+### Two people argue. An unexpected judge, a fair ruling. Friends vote as the jury.
 
 **[▶ Try it live: fur-verdict.jennymy005.workers.dev](https://fur-verdict.jennymy005.workers.dev/)**
 
@@ -31,6 +31,8 @@ Sometimes, the most unexpected judges in a family are the children and pets. The
 **That's the inspiration behind Fur Verdict.**
 
 We created an AI-powered virtual courtroom where everyday disagreements are heard by fictional animal and kid judges. Each judge brings a unique personality, a different perspective, and a touch of humor to the courtroom.
+
+The judge may be unexpected, but the ruling is never arbitrary. Every judge decides from the facts in the two statements and the behavior they describe, never from mood or from who argues better. The personality only changes the voice.
 
 Our mission isn't to decide who wins or loses. It's to help people see things differently, break the tension, and reconnect through humor.
 
