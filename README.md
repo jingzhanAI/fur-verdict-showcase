@@ -94,7 +94,35 @@ Tick **The Full Bench** and the whole bench hears the case: eight judges, or nin
 
 <img src="docs/screenshots/bench-v2.jpg" alt="The Full Bench: tick it on the home page, the votes are revealed one by one, then each judge concurs or dissents" width="100%">
 
+The same three moments, one phone screen at a time:
+
+<table>
+  <tr>
+    <td width="33%"><img src="docs/screenshots/bench-1.jpg" alt="Home page with The Full Bench ticked and a custom picture as the ninth seat"></td>
+    <td width="33%"><img src="docs/screenshots/bench-2.jpg" alt="Votes revealed one by one: Luca 1, Maya 3, five of nine revealed"></td>
+    <td width="33%"><img src="docs/screenshots/bench-3.jpg" alt="Final 6 to 2 score with a Concur, Dissent or Abstain card per judge and the majority and dissenting opinions"></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Tick the bench.</b> The eight judges are dimmed because the whole bench hears the case. The ninth seat is your own picture.</td>
+    <td valign="top"><b>Votes are in.</b> The running score (here 1 to 3 with 5 of 9 revealed) and each judge's vote with a one-line reason.</td>
+    <td valign="top"><b>Concur or dissent.</b> The 6 to 2 score, a card per judge (with who changed their vote) and both written opinions.</td>
+  </tr>
+</table>
+
 <img src="docs/screenshots/reveal.jpg" alt="The votes are revealed one judge at a time: nine votes pending, four revealed, the Owl as Chief Justice last, then the verdict" width="100%">
+
+<table>
+  <tr>
+    <td width="33%"><img src="docs/screenshots/reveal-1.jpg" alt="Score 0 to 0, all nine votes pending"></td>
+    <td width="33%"><img src="docs/screenshots/reveal-2.jpg" alt="Four of nine votes revealed, Maya leads 3 to 0 with one even"></td>
+    <td width="33%"><img src="docs/screenshots/reveal-3.jpg" alt="Eight votes revealed and a button to reveal the Chief Justice vote"></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>0 of 9 revealed.</b> Every seat shows Pending and the score is 0 to 0.</td>
+    <td valign="top"><b>4 of 9 revealed.</b> Each tap shows one judge: a percentage for the side they hold more responsible, and a line in their own voice.</td>
+    <td valign="top"><b>The Owl votes last.</b> "Reveal the Chief Justice's vote" ends the suspense, and there is a "Show all votes" shortcut.</td>
+  </tr>
+</table>
 
 The votes are revealed **one judge at a time**: the score starts at 0 to 0, nine judges show Pending, and each tap reveals one vote, with the Owl last. The verdict then shows the score, a Concur or Dissent card for each judge, the majority opinion, the dissenting opinion, and who changed their vote after deliberation.
 
@@ -140,6 +168,19 @@ In the story, a child or a pet is sometimes the unexpected little judge. So any 
 
 <img src="docs/screenshots/own-judge.jpg" alt="A pet dog as the judge: upload a picture, the pet presides, share the verdict" width="100%">
 
+<table>
+  <tr>
+    <td width="33%"><img src="docs/screenshots/pet-1.jpg" alt="A pet dog picture as the judge on the home page"></td>
+    <td width="33%"><img src="docs/screenshots/pet-2.jpg" alt="The verdict presided over by the custom judge"></td>
+    <td width="33%"><img src="docs/screenshots/pet-3.jpg" alt="The share picture with the pet dog as judge"></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Upload a picture.</b> A pet, a drawing or a character becomes the "Your own" judge and shows on the home page.</td>
+    <td valign="top"><b>Your picture presides.</b> The verdict says "Presiding: Serious Judge (Your own)" with the same stamp and split.</td>
+    <td valign="top"><b>Share the verdict.</b> The pet judge is on the picture that goes to the group chat.</td>
+  </tr>
+</table>
+
 - The picture is shrunk on the phone and stays on the device. It is sent to the server only when a case is shared with friends or opened as a room, and it is then kept with the case for at most 7 days, like everything else.
 - A custom picture gets the friendly all-round voice; the personalities belong to the eight built-in judges.
 - Pictures are not moderated automatically, so there is a report button, a delete button and an admin review page.
@@ -170,6 +211,25 @@ The home page has a pineapple-pizza example case that walks through the whole pr
 
 <img src="docs/screenshots/tour-bench-v2.jpg" alt="The guided example in five steps: pick a judge, argue in a room, get the verdict, friends vote, share a picture" width="100%">
 
+Each step as a phone screen:
+
+<table>
+  <tr>
+    <td width="20%"><img src="docs/screenshots/tour-1.jpg" alt="Step 1: pick a judge, or the Full Bench"></td>
+    <td width="20%"><img src="docs/screenshots/tour-2.jpg" alt="Step 2: argue in a room, both statements visible"></td>
+    <td width="20%"><img src="docs/screenshots/tour-3.jpg" alt="Step 3: get the verdict, with the votes coming in"></td>
+    <td width="20%"><img src="docs/screenshots/tour-4.jpg" alt="Step 4: the 6 to 2 score with a card per judge"></td>
+    <td width="20%"><img src="docs/screenshots/tour-5.jpg" alt="Step 5: the share picture"></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>1. Pick a judge.</b> Eight characters, or The Full Bench.</td>
+    <td valign="top"><b>2. Argue in a room.</b> Luca and Maya each tell their story.</td>
+    <td valign="top"><b>3. Get the verdict.</b> The bench votes one judge at a time, the Owl last.</td>
+    <td valign="top"><b>4. Scroll the verdict.</b> The 6 to 2 score and a Concur, Dissent or Abstain card per judge, before friends vote.</td>
+    <td valign="top"><b>5. Share a picture.</b> The verdict as a card for the group chat.</td>
+  </tr>
+</table>
+
 1. **Pick a judge.** Eight characters, each with a personality, plus three speaking styles.
 2. **Argue in a room.** Both sides have their say and can read each other.
 3. **Get the verdict.** A ruling with each person's share of responsibility, reasoning and advice.
@@ -190,6 +250,21 @@ The home page has a pineapple-pizza example case that walks through the whole pr
     <td valign="top"><b>2. The verdict.</b> A one-line ruling, each side's share of responsibility, reasoning, a case summary and advice.</td>
     <td valign="top"><b>3. Friends vote.</b> Anyone with the jury link reads the verdict (never the statements), picks who is more in the wrong, and leaves a line. The tally updates live.</td>
     <td valign="top"><b>4. Share a picture.</b> One tap makes a card with the judge, both sides, the ruling, the split and what each side said.</td>
+  </tr>
+</table>
+
+More screens:
+
+<table>
+  <tr>
+    <td width="33%"><img src="docs/screenshots/home.jpg" alt="Home page: the Owl mascot, the tagline and the judge picker"></td>
+    <td width="33%"><img src="docs/screenshots/verdict.jpg" alt="The full verdict screen with the paw stamp, the ruling and the 6 to 2 bench score"></td>
+    <td width="33%"><img src="docs/screenshots/share-card.jpg" alt="The shareable verdict picture with the Owl as judge"></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Home.</b> The Owl mascot, the one-line pitch and the judge picker, with a short note on the selected judge's personality.</td>
+    <td valign="top"><b>The full verdict.</b> The paw stamp, the one-line ruling, the percentage split and the bench score, in one long screen.</td>
+    <td valign="top"><b>The picture you share.</b> Judge, both sides, ruling, split, the nine-face bench ring and a link back to the app.</td>
   </tr>
 </table>
 
