@@ -32,7 +32,9 @@ Sometimes, the most unexpected judges in a family are the children and pets. The
 
 We created an AI-powered virtual courtroom where everyday disagreements are heard by fictional animal and kid judges. Each judge brings a unique personality, a different perspective, and a touch of humor to the courtroom.
 
-The judge may be unexpected, but the ruling is never arbitrary. Every judge decides from the facts in the two statements and the behavior they describe, never from mood or from who argues better. The personality only changes the voice.
+**Different personalities. Same principles of fairness.**
+
+The judges may be unexpected and look very different, and each brings a unique perspective. But the ruling is never arbitrary. Every judge decides from the facts in the two statements and the behavior they describe, never from mood or from who argues better. The personality only changes the voice: all of them follow the same principles of fairness, impartiality and evidence-based reasoning.
 
 Our mission isn't to decide who wins or loses. It's to help people see things differently, break the tension, and reconnect through humor.
 
