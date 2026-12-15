@@ -56,7 +56,7 @@ The same story is on the site: [Every Family Has a Little Judge](https://fur-ver
 
 ## Meet the judges
 
-Fur Verdict has nine judges (eight cartoon judges + one judge of your own choosing), each with its own personality, and anyone can add their own. Two of them carry the story.
+Fur Verdict has eight judges, each with its own personality, plus a ninth judge of your own choosing. Two of them carry the story.
 
 <table>
   <tr>
@@ -119,7 +119,7 @@ I think this is the part of the design that matters most. The verdict is only th
 
 ## The Full Bench: nine judges, one ruling
 
-Tick **The Full Bench** and the whole bench hears the case: eight judges, or nine when you add your own picture. **Each judge votes alone first**: none of them sees another judge's opinion, so the first votes cannot influence each other. Then the bench **deliberates**: every judge reads the others' first votes and may keep or change its own, and the app records who changed. The majority decides, and **the Owl, as Chief Justice, writes the opinion and breaks ties**. The ninth seat is the person's own picture, when they have uploaded one.
+Tick **The Full Bench** and the whole bench hears the case: the eight judges, plus a ninth judge of your own choosing when you add a picture. **Each judge votes alone first**: none of them sees another judge's opinion, so the first votes cannot influence each other. Then the bench **deliberates**: every judge reads the others' first votes and may keep or change its own, and the app records who changed. The majority decides, and **the Owl, as Chief Justice, writes the opinion and breaks ties**. The ninth seat is the person's own picture, when they have uploaded one.
 
 <table>
   <tr>
@@ -140,7 +140,7 @@ Tick **The Full Bench** and the whole bench hears the case: eight judges, or nin
 
 Step by step, with what happens when a judge is not available:
 
-1. **Every judge votes alone** (eight judges, or nine with the person's own picture). Each one is a separate AI call and sees only the case.
+1. **Every judge votes alone** (the eight judges, plus the person's own ninth judge when they have added one). Each one is a separate AI call and sees only the case.
 2. **A judge that fails gets one more try.** If an answer is missing or unreadable, that judge is asked once more, so a small hiccup does not cost a seat.
 3. **If it still cannot be reached, the seat stays empty and the page says so**: "1 judge (Kid) could not be reached and sat this one out." The bench carries on as long as at least five judges, the Owl among them, have voted. Otherwise nothing is charged and the person is asked to try again.
 4. **Votes are revealed one at a time**, Owl last, with the score building from 0 to 0.
