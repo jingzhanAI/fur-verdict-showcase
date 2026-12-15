@@ -42,7 +42,7 @@ The inspiration is a child's playful point of view, without putting a real child
 
 The same story is on the site: [Every Family Has a Little Judge](https://fur-verdict.jennymy005.workers.dev/about).
 
-### Built for small, low-stakes disagreements
+## Built for small, low-stakes disagreements
 
 | Everyday dispute | Who argues about it |
 |---|---|
@@ -54,7 +54,7 @@ The same story is on the site: [Every Family Has a Little Judge](https://fur-ver
 | Who owes whom an apology? | Friends |
 | Who cheated during the board game? | Game nights, social groups |
 
-### Meet the judges
+## Meet the judges
 
 Fur Verdict has nine judges (eight cartoon judges + one judge of your own choosing), each with its own personality, and anyone can add their own. Two of them carry the story.
 
@@ -69,7 +69,7 @@ Fur Verdict has nine judges (eight cartoon judges + one judge of your own choosi
   </tr>
 </table>
 
-#### The whole bench
+### The whole bench
 
 <img src="docs/judges.jpg" alt="The eight judges: Owl, Cat, Dog, Panda, Parrot, Horse, Monkey and Kid" width="100%">
 
@@ -88,43 +88,55 @@ The same case can get very different verdicts, which is a reason to hear it agai
 
 The character only changes the voice. Who is right comes from the facts in the two statements, never from the judge's personality, and the jokes never target a person's character, looks or background.
 
-#### The Full Bench: nine judges, one ruling
+## How an argument plays out
+
+The home page has a pre-written **pineapple-pizza example** that walks through all of this in about a minute. It needs no sign-up and makes no AI call. The five pictures at the top of this page are that walk-through: pick a judge, argue in a room, get the verdict, friends vote, share a picture.
+
+1. **Choose a judge** (owl, cat, dog, panda, parrot, horse, monkey, kid, or your own picture) or **The Full Bench** (all of them vote), and a tone (serious, sassy, gentle).
+2. **Argue.** Both sides tell their story separately, and the judge goes by facts and behavior, not by who argues better.
+   - *Same phone:* Side A writes, passes the phone, Side B writes.
+   - *Link room:* Side A writes and sends a link. Side B opens it on their own phone, reads the statement and answers. After that either person can add a statement or ask for the verdict at any time, round after round.
+3. **The judge rules.** The backend asks Claude for a structured verdict: a one-line ruling, each side's share of responsibility, reasoning, a case summary, and advice for each person.
+4. **Friends vote** on a jury link. They see the verdict, never the statements. New rounds reset the vote.
+5. **Share** the result as a generated picture (judge, both sides, ruling, percentage bar and what each side said).
+
+Also: voice input, photo avatars for both sides, a 60-second "take back my statement" window, report and delete buttons.
+
+## The loop that matters most: friends vote, then the verdict gets shared
+
+I think this is the part of the design that matters most. The verdict is only the start: the people in the dispute send a jury link to friends, and the final picture is made to be dropped into a group chat.
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/jury.jpg" alt="Friend jury page: vote form and live tally with comments"></td>
+    <td width="50%"><img src="docs/screenshots/share-card.jpg" alt="The shareable verdict picture"></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Friends vote.</b> Anyone with the jury link reads the verdict (never the statements), picks who is more in the wrong and leaves a line. The tally updates live.</td>
+    <td valign="top"><b>Share a picture.</b> One tap makes a card with the judge, both sides, the ruling, the split, what each side said and a link back to the app.</td>
+  </tr>
+</table>
+
+## The Full Bench: nine judges, one ruling
 
 Tick **The Full Bench** and the whole bench hears the case: eight judges, or nine when you add your own picture. **Each judge votes alone first**: none of them sees another judge's opinion, so the first votes cannot influence each other. Then the bench **deliberates**: every judge reads the others' first votes and may keep or change its own, and the app records who changed. The majority decides, and **the Owl, as Chief Justice, writes the opinion and breaks ties**. The ninth seat is the person's own picture, when they have uploaded one.
 
-<img src="docs/screenshots/bench-v2.jpg" alt="The Full Bench: tick it on the home page, the votes are revealed one by one, then each judge concurs or dissents" width="100%">
-
-The same three moments, one phone screen at a time:
-
 <table>
   <tr>
-    <td width="33%"><img src="docs/screenshots/bench-1.jpg" alt="Home page with The Full Bench ticked and a custom picture as the ninth seat"></td>
-    <td width="33%"><img src="docs/screenshots/bench-2.jpg" alt="Votes revealed one by one: Luca 1, Maya 3, five of nine revealed"></td>
-    <td width="33%"><img src="docs/screenshots/bench-3.jpg" alt="Final 6 to 2 score with a Concur, Dissent or Abstain card per judge and the majority and dissenting opinions"></td>
+    <td width="20%"><img src="docs/screenshots/bench-1.jpg" alt="Home page with The Full Bench ticked"></td>
+    <td width="20%"><img src="docs/screenshots/reveal-1.jpg" alt="Score 0 to 0, nine votes pending"></td>
+    <td width="20%"><img src="docs/screenshots/reveal-2.jpg" alt="Four of nine votes revealed"></td>
+    <td width="20%"><img src="docs/screenshots/reveal-3.jpg" alt="Eight votes revealed, button for the Chief Justice vote"></td>
+    <td width="20%"><img src="docs/screenshots/bench-3.jpg" alt="Final 6 to 2 with a Concur, Dissent or Abstain card per judge and both opinions"></td>
   </tr>
   <tr>
-    <td valign="top"><b>Tick the bench.</b> The eight judges are dimmed because the whole bench hears the case. The ninth seat is your own picture.</td>
-    <td valign="top"><b>Votes are in.</b> The running score (here 1 to 3 with 5 of 9 revealed) and each judge's vote with a one-line reason.</td>
-    <td valign="top"><b>Concur or dissent.</b> The 6 to 2 score, a card per judge (with who changed their vote) and both written opinions.</td>
+    <td valign="top"><b>1. Tick the bench.</b> The whole bench hears the case.</td>
+    <td valign="top"><b>2. Nine votes pending.</b> The score starts at 0 to 0.</td>
+    <td valign="top"><b>3. Tap to reveal.</b> One judge at a time, each in its own voice.</td>
+    <td valign="top"><b>4. The Owl votes last.</b> Reveal the Chief Justice's vote, or show all.</td>
+    <td valign="top"><b>5. The verdict.</b> 6 to 2, a card per judge, both written opinions.</td>
   </tr>
 </table>
-
-<img src="docs/screenshots/reveal.jpg" alt="The votes are revealed one judge at a time: nine votes pending, four revealed, the Owl as Chief Justice last, then the verdict" width="100%">
-
-<table>
-  <tr>
-    <td width="33%"><img src="docs/screenshots/reveal-1.jpg" alt="Score 0 to 0, all nine votes pending"></td>
-    <td width="33%"><img src="docs/screenshots/reveal-2.jpg" alt="Four of nine votes revealed, Maya leads 3 to 0 with one even"></td>
-    <td width="33%"><img src="docs/screenshots/reveal-3.jpg" alt="Eight votes revealed and a button to reveal the Chief Justice vote"></td>
-  </tr>
-  <tr>
-    <td valign="top"><b>0 of 9 revealed.</b> Every seat shows Pending and the score is 0 to 0.</td>
-    <td valign="top"><b>4 of 9 revealed.</b> Each tap shows one judge: a percentage for the side they hold more responsible, and a line in their own voice.</td>
-    <td valign="top"><b>The Owl votes last.</b> "Reveal the Chief Justice's vote" ends the suspense, and there is a "Show all votes" shortcut.</td>
-  </tr>
-</table>
-
-The votes are revealed **one judge at a time**: the score starts at 0 to 0, nine judges show Pending, and each tap reveals one vote, with the Owl last. The verdict then shows the score, a Concur or Dissent card for each judge, the majority opinion, the dissenting opinion, and who changed their vote after deliberation.
 
 Step by step, with what happens when a judge is not available:
 
@@ -162,11 +174,9 @@ flowchart TD
 - **It costs more.** A bench is one round for the person, but ten AI calls (nine short ones, one longer one), roughly five times the tokens of a single verdict (an estimate, not measured).
 - Whether the bench is more fun, or gets shared more than a single judge, is **not validated yet**.
 
-#### Bring your own judge
+## Bring your own judge
 
 In the story, a child or a pet is sometimes the unexpected little judge. So any picture can take the bench (it is also the ninth seat of the Full Bench): tap **Your own**, pick a picture of your dog, your cat or a character you made, and it presides over your case, appears on the share picture and speaks in a friendly all-round voice.
-
-<img src="docs/screenshots/own-judge.jpg" alt="A pet dog as the judge: upload a picture, the pet presides, share the verdict" width="100%">
 
 <table>
   <tr>
@@ -175,8 +185,8 @@ In the story, a child or a pet is sometimes the unexpected little judge. So any 
     <td width="33%"><img src="docs/screenshots/pet-3.jpg" alt="The share picture with the pet dog as judge"></td>
   </tr>
   <tr>
-    <td valign="top"><b>Upload a picture.</b> A pet, a drawing or a character becomes the "Your own" judge and shows on the home page.</td>
-    <td valign="top"><b>Your picture presides.</b> The verdict says "Presiding: Serious Judge (Your own)" with the same stamp and split.</td>
+    <td valign="top"><b>Upload a picture.</b> A pet, a drawing or a character becomes the "Your own" judge.</td>
+    <td valign="top"><b>Your picture presides.</b> The verdict names it as the presiding judge.</td>
     <td valign="top"><b>Share the verdict.</b> The pet judge is on the picture that goes to the group chat.</td>
   </tr>
 </table>
@@ -186,13 +196,13 @@ In the story, a child or a pet is sometimes the unexpected little judge. So any 
 - Pictures are not moderated automatically, so there is a report button, a delete button and an admin review page.
 - Whether a pet judge makes people share more is **not validated yet**.
 
-### What it is, and what it is not
+## What it is, and what it is not
 
 - **It is** a consumer social-entertainment app. The product loop is: a small dispute, a funny verdict, friends vote, and a picture to share.
 - **It is not** advice, mediation or a substitute for a real court. Anything involving violence, threats, abuse or self-harm is not judged: the judge gently says this court is not the right place and points to real help instead.
 - **Who uses it:** adults and teens, alone or together as a family. It is not meant for children under 13.
 
-### Status
+## Status
 
 Fur Verdict is a working prototype. Whether people will come back to it, and whether any of it could earn money, is **not yet validated**. What I want to learn first, and the app already counts privately, with no names or contents:
 
@@ -204,81 +214,6 @@ Fur Verdict is a working prototype. Whether people will come back to it, and whe
 - how many people open the app again on later days.
 
 The sharing loop (jury link and verdict picture) is the part of the design that I think matters most, and I also want to find out whether a pet judge, or the Full Bench, makes people share more.
-
-## Try the guided example
-
-The home page has a pineapple-pizza example case that walks through the whole product in five steps. It is pre-written, so it needs no sign-up and makes no AI call. It starts as **The Full Bench** (nine judges vote); untick it to see a single judge instead.
-
-<img src="docs/screenshots/tour-bench-v2.jpg" alt="The guided example in five steps: pick a judge, argue in a room, get the verdict, friends vote, share a picture" width="100%">
-
-Each step as a phone screen:
-
-<table>
-  <tr>
-    <td width="20%"><img src="docs/screenshots/tour-1.jpg" alt="Step 1: pick a judge, or the Full Bench"></td>
-    <td width="20%"><img src="docs/screenshots/tour-2.jpg" alt="Step 2: argue in a room, both statements visible"></td>
-    <td width="20%"><img src="docs/screenshots/tour-3.jpg" alt="Step 3: get the verdict, with the votes coming in"></td>
-    <td width="20%"><img src="docs/screenshots/tour-4.jpg" alt="Step 4: the 6 to 2 score with a card per judge"></td>
-    <td width="20%"><img src="docs/screenshots/tour-5.jpg" alt="Step 5: the share picture"></td>
-  </tr>
-  <tr>
-    <td valign="top"><b>1. Pick a judge.</b> Eight characters, or The Full Bench.</td>
-    <td valign="top"><b>2. Argue in a room.</b> Luca and Maya each tell their story.</td>
-    <td valign="top"><b>3. Get the verdict.</b> The bench votes one judge at a time, the Owl last.</td>
-    <td valign="top"><b>4. Scroll the verdict.</b> The 6 to 2 score and a Concur, Dissent or Abstain card per judge, before friends vote.</td>
-    <td valign="top"><b>5. Share a picture.</b> The verdict as a card for the group chat.</td>
-  </tr>
-</table>
-
-1. **Pick a judge.** Eight characters, each with a personality, plus three speaking styles.
-2. **Argue in a room.** Both sides have their say and can read each other.
-3. **Get the verdict.** A ruling with each person's share of responsibility, reasoning and advice.
-4. **Friends vote.** The jury sees the verdict (never the statements) and votes. You can cast a vote in the example; nothing is saved.
-5. **Share a picture.** The verdict becomes a card you can send to a group chat.
-
-## See it in action
-
-<table>
-  <tr>
-    <td width="25%"><img src="docs/screenshots/room.jpg" alt="Dispute room with both statements"></td>
-    <td width="25%"><img src="docs/screenshots/verdict-card.jpg" alt="The verdict with percentage split, reasoning and advice"></td>
-    <td width="25%"><img src="docs/screenshots/jury.jpg" alt="Friend jury page: vote form and live tally with comments"></td>
-    <td width="25%"><img src="docs/screenshots/share-card.jpg" alt="The shareable verdict picture"></td>
-  </tr>
-  <tr>
-    <td valign="top"><b>1. Dispute room.</b> Side A writes and sends a link. Side B joins from their own phone. Either side can add a statement or ask for the verdict, any time.</td>
-    <td valign="top"><b>2. The verdict.</b> A one-line ruling, each side's share of responsibility, reasoning, a case summary and advice.</td>
-    <td valign="top"><b>3. Friends vote.</b> Anyone with the jury link reads the verdict (never the statements), picks who is more in the wrong, and leaves a line. The tally updates live.</td>
-    <td valign="top"><b>4. Share a picture.</b> One tap makes a card with the judge, both sides, the ruling, the split and what each side said.</td>
-  </tr>
-</table>
-
-More screens:
-
-<table>
-  <tr>
-    <td width="33%"><img src="docs/screenshots/home.jpg" alt="Home page: the Owl mascot, the tagline and the judge picker"></td>
-    <td width="33%"><img src="docs/screenshots/verdict.jpg" alt="The full verdict screen with the paw stamp, the ruling and the 6 to 2 bench score"></td>
-    <td width="33%"><img src="docs/screenshots/share-card.jpg" alt="The shareable verdict picture with the Owl as judge"></td>
-  </tr>
-  <tr>
-    <td valign="top"><b>Home.</b> The Owl mascot, the one-line pitch and the judge picker, with a short note on the selected judge's personality.</td>
-    <td valign="top"><b>The full verdict.</b> The paw stamp, the one-line ruling, the percentage split and the bench score, in one long screen.</td>
-    <td valign="top"><b>The picture you share.</b> Judge, both sides, ruling, split, the nine-face bench ring and a link back to the app.</td>
-  </tr>
-</table>
-
-## What it does
-
-1. **Choose a judge** (owl, cat, dog, panda, parrot, horse, monkey, kid, or your own picture) or **The Full Bench** (all of them vote), and a tone (serious, sassy, gentle).
-2. **Two ways to argue**
-   - *Same phone:* Side A writes, passes the phone, Side B writes.
-   - *Link room:* Side A writes and sends a link. Side B opens it on their own phone, reads the statement and answers. After that either person can add a statement or ask for the verdict at any time, round after round.
-3. **The judge rules.** The backend asks Claude for a structured verdict: a one-line ruling, each side's share of responsibility, reasoning, a case summary, and advice for each person. On the Full Bench, each judge votes alone first, the bench then deliberates, and the backend records who changed their vote and works out the tally and the ruling.
-4. **Friends vote** on a jury link (they see the verdict, never the statements). New rounds reset the vote.
-5. **Share** the result as a generated picture (judge, both sides, verdict, percentage bar and the statements).
-
-Also: voice input, photo avatars for both sides, a 60-second "take back my statement" window, report and delete buttons, and a guided five-step example that costs nothing to try.
 
 ## Engineering highlights
 
