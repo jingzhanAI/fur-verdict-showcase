@@ -4,7 +4,7 @@
 
 # Fur Verdict — AI-Powered Virtual Courtroom
 
-### Two people argue. A unexpected judge rules. Friends vote as the jury.
+### Two people argue. An unexpected judge rules. Friends vote as the jury.
 
 **[▶ Try it live: fur-verdict.jennymy005.workers.dev](https://fur-verdict.jennymy005.workers.dev/)**
 
