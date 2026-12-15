@@ -20,7 +20,7 @@ Fur Verdict is a mobile-first web app that I designed, built, tested and deploye
 
 ## Our story: every family has a little judge
 
-**Real Disputes. Cartoon Judge. Less Arguing. More Laughing.**
+**Real Disputes. Unexpected Judge. Less Arguing. More Laughing.**
 
 Every family has arguments. What if we could turn them into laughter?
 
