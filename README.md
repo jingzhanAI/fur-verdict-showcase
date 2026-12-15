@@ -4,7 +4,7 @@
 
 # Fur Verdict — AI-Powered Virtual Courtroom
 
-### Two people argue. A cartoon judge rules. Friends vote as the jury.
+### Two people argue. A unexpected judge rules. Friends vote as the jury.
 
 **[▶ Try it live: fur-verdict.jennymy005.workers.dev](https://fur-verdict.jennymy005.workers.dev/)**
 
@@ -56,7 +56,7 @@ The same story is on the site: [Every Family Has a Little Judge](https://fur-ver
 
 ### Meet the judges
 
-Fur Verdict has eight cartoon judges, each with its own personality, and anyone can add their own. Two of them carry the story.
+Fur Verdict has nine judges (eight cartoon judges + one judge of your own choosing), each with its own personality, and anyone can add their own. Two of them carry the story.
 
 <table>
   <tr>
